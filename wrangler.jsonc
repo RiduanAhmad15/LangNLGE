@@ -1,0 +1,23 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "langnlge",
+  "main": "src/worker.js",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./public",
+    "binding": "ASSETS",
+    "run_worker_first": ["/api/*"],
+    "not_found_handling": "single-page-application"
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "langnlge-db",
+      "database_id": "0ef715e6-ddb3-4688-b7cc-641a2a4ab642"
+    }
+  ],
+  "routes": [
+    { "pattern": "duolingo-nl.listedin.org", "custom_domain": true }
+  ],
+  "observability": { "enabled": true }
+}

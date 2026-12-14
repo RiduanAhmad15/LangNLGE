@@ -1,0 +1,14 @@
+{
+  "name": "langnlge",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Tulip & Pretzel — The Golden Route: travel Dutch & German study cards, quizzes and landmark collection",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "db:init": "wrangler d1 execute langnlge-db --remote --file=./schema.sql"
+  },
+  "devDependencies": {
+    "wrangler": "^4.50.0"
+  }
+}
